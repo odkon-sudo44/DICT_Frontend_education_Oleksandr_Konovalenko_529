@@ -1,10 +1,36 @@
 #news {
+  video {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto 20px;
+  }
+
   .news-cards {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+
     .news-card {
+      flex: 1 1 0;
+      display: flex;
+      flex-direction: column;
+      padding: 0 20px;
       border-right: 1px solid $red;
 
+      &:first-child {
+        padding-left: 0;
+      }
+
       &:last-child {
+        padding-right: 0;
         border-right: none;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        object-fit: cover;
       }
 
       .content-wrapper {

@@ -1,3 +1,19 @@
 footer {
   padding: 40px 0;
+  border-top: 1px solid var(--grey-color);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  .logo img {
+    display: block;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
 }
