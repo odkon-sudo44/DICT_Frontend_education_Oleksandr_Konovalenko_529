@@ -5,3 +5,6 @@
 .sass-cache
 .sass-cache/*
 *.css.map
+# practical works (tasks)
+pr/
+*.pdf

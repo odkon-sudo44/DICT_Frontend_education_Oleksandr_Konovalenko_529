@@ -7,10 +7,9 @@
     <meta content="ie=edge" http-equiv="X-UA-Compatible">
     <title>Homepage | Department of Information and
         Communication Technologies</title>
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
 </head>
 <body>
-<!-- header -->
 <header>
     <nav>
         <ul>
@@ -21,9 +20,7 @@
         </ul>
     </nav>
 </header>
-<!--main-->
 <main>
-    <!-- банер -->
     <section>
         <img src="https://picsum.photos/id/0/1200/400"
              alt="Студенти працюють за ноутбуками"
@@ -37,24 +34,25 @@
             шлях вже сьогодні!
         </p>
     </section>
-    <section>
-        <h2 id="specialties">Наші спеціальності</h2>
+    <section id="specialties">
+        <h2>Наші спеціальності</h2>
         <p>
             Ми спеціалізуємось на підготовці фахівців в області мережевих, програмних
             та інформаційних технологій за двома
             напрямками 172 - Електронні комунікації та радіотехніка і 126 -
             Інформаційні системи та технології.
         </p>
-        <div class="specialty-card">
-            <h3>172 - Електронні комунікації та радіотехніка</h3>
-            <p>Освітня програма "Інжиніринг і програмування інфокомунікаційних систем".</p>
-        </div>
-        <div class="specialty-card">
-            <h3>126 - Інформаційні системи та технології</h3>
-            <p>Освітня програма "Інформаційні мережі зв'язку".</p>
+        <div class="cards-wrapper">
+            <div class="card">
+                <h3>172 - Електронні комунікації та радіотехніка</h3>
+                <p>Освітня програма "Інжиніринг і програмування інфокомунікаційних систем".</p>
+            </div>
+            <div class="card">
+                <h3>126 - Інформаційні системи та технології</h3>
+                <p>Освітня програма "Інформаційні мережі зв'язку".</p>
+            </div>
         </div>
     </section>
-    <!-- освітня програма -->
     <section>
         <h2>1 Курс</h2>
         <table>
@@ -141,40 +139,43 @@
             інформаційних систем.
         </p>
     </section>
-    <section>
+    <section id="in-numbers">
         <h2>Якщо в числах</h2>
-        <div class="number-card">
-            <h3>25+</h3>
-            <p>років досвіду</p>
-        </div>
-        <div class="number-card">
-            <h3>500+</h3>
-            <p>студентів</p>
-        </div>
-        <div class="number-card">
-            <h3>20+</h3>
-            <p>компаній-партнерів</p>
-        </div>
-        <div class="number-card">
-            <h3>95%</h3>
-            <p>випускників працевлаштовані</p>
+        <div class="cards-wrapper">
+            <div class="card">
+                <h3>25+</h3>
+                <p>років досвіду</p>
+            </div>
+            <div class="card">
+                <h3>500+</h3>
+                <p>студентів</p>
+            </div>
+            <div class="card">
+                <h3>20+</h3>
+                <p>компаній-партнерів</p>
+            </div>
+            <div class="card">
+                <h3>95%</h3>
+                <p>випускників працевлаштовані</p>
+            </div>
         </div>
     </section>
-    <!-- відгуки випускників -->
-    <section>
+    <section id="feedbacks">
         <h2>#DICTExperience</h2>
         <p>Відгук випускника кафедри:</p>
         <audio controls>
             <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
             Ваш браузер не підтримує аудіо.
         </audio>
-        <div class="review-card">
-            <h3>Олена, випускниця 2022</h3>
-            <p>Навчання на кафедрі дало мені сильну базу з програмування та мереж. Зараз працюю DevOps-інженеркою.</p>
-        </div>
-        <div class="review-card">
-            <h3>Максим, випускник 2023</h3>
-            <p>Найбільше сподобались практичні заняття та проєкти з компаніями-партнерами.</p>
+        <div class="cards-wrapper">
+            <div class="card">
+                <h3>Олена, випускниця 2022</h3>
+                <p>Навчання на кафедрі дало мені сильну базу з програмування та мереж. Зараз працюю DevOps-інженеркою.</p>
+            </div>
+            <div class="card">
+                <h3>Максим, випускник 2023</h3>
+                <p>Найбільше сподобались практичні заняття та проєкти з компаніями-партнерами.</p>
+            </div>
         </div>
     </section>
     <section>
@@ -201,35 +202,36 @@
         <img src="https://placehold.co/160x80?text=Partner+3" alt="Логотип компанії" title="Partner 3" width="160" height="80">
         <img src="https://placehold.co/160x80?text=Partner+4" alt="Логотип компанії" title="Partner 4" width="160" height="80">
     </section>
-    <section>
-        <h2 id="news">Новини</h2>
+    <section id="news">
+        <h2>Новини</h2>
         <video autoplay muted loop playsinline width="640">
             <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
             Ваш браузер не підтримує відео.
         </video>
-        <div class="news-card">
-            <img src="https://picsum.photos/id/20/300/200" alt="Новина 1" width="300" height="200">
-            <div class="news-content">
-                <h3>День відкритих дверей</h3>
-                <p>Запрошуємо абітурієнтів познайомитися з кафедрою та викладачами.</p>
+        <div class="news-cards">
+            <div class="news-card">
+                <img src="https://picsum.photos/id/20/300/200" alt="Новина 1" width="300" height="200">
+                <div class="content-wrapper">
+                    <h3>День відкритих дверей</h3>
+                    <p>Запрошуємо абітурієнтів познайомитися з кафедрою та викладачами.</p>
+                </div>
             </div>
-        </div>
-        <div class="news-card">
-            <img src="https://picsum.photos/id/48/300/200" alt="Новина 2" width="300" height="200">
-            <div class="news-content">
-                <h3>Хакатон для студентів</h3>
-                <p>Студенти кафедри взяли участь у хакатоні та посіли призові місця.</p>
+            <div class="news-card">
+                <img src="https://picsum.photos/id/48/300/200" alt="Новина 2" width="300" height="200">
+                <div class="content-wrapper">
+                    <h3>Хакатон для студентів</h3>
+                    <p>Студенти кафедри взяли участь у хакатоні та посіли призові місця.</p>
+                </div>
             </div>
-        </div>
-        <div class="news-card">
-            <img src="https://picsum.photos/id/60/300/200" alt="Новина 3" width="300" height="200">
-            <div class="news-content">
-                <h3>Нова лабораторія</h3>
-                <p>На кафедрі відкрилася нова лабораторія мережевих технологій.</p>
+            <div class="news-card">
+                <img src="https://picsum.photos/id/60/300/200" alt="Новина 3" width="300" height="200">
+                <div class="content-wrapper">
+                    <h3>Нова лабораторія</h3>
+                    <p>На кафедрі відкрилася нова лабораторія мережевих технологій.</p>
+                </div>
             </div>
         </div>
     </section>
-    <!-- форма зворотного зв'язку -->
     <section>
         <img src="https://picsum.photos/id/1/600/600"
              alt="Рука відчиняє двері"
@@ -289,7 +291,6 @@
         </p>
     </section>
 </main>
-<!-- footer -->
 <footer>
     <p>
         <a href="mailto:k504@khai.edu">k504@khai.edu</a>
