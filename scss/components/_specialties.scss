@@ -1,0 +1,12 @@
+#specialties {
+  .cards-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+    .card {
+      @include card;
+      flex: 1 1 0;
+    }
+  }
+}
