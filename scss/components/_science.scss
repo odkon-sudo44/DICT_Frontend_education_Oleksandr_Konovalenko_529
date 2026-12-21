@@ -1,20 +1,31 @@
 #science {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 40px;
+  flex-direction: column;
+  gap: 20px;
 
-  .content-wrapper {
-    flex: 1 1 0;
+  .content-wrapper,
+  .image-wrapper {
+    width: 100%;
   }
 
   .image-wrapper {
-    flex: 1 1 0;
-
     img {
       display: block;
       width: 100%;
       border-radius: 20px;
+    }
+  }
+}
+
+@include tablet {
+  #science {
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+
+    .content-wrapper,
+    .image-wrapper {
+      width: 50%;
     }
   }
 }

@@ -1,8 +1,14 @@
 #contact {
   .contacts-wrapper {
     display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@include tablet {
+  #contact .contacts-wrapper {
     flex-direction: row;
-    flex-wrap: wrap;
     justify-content: space-between;
     gap: 20px;
 

@@ -1,3 +1,4 @@
+// Mobile: одна колонка
 #news {
   video {
     display: block;
@@ -9,22 +10,18 @@
   .news-cards {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: stretch;
 
     .news-card {
-      flex: 1 1 0;
+      width: 100%;
       display: flex;
       flex-direction: column;
-      padding: 0 20px;
-      border-right: 1px solid $red;
-
-      &:first-child {
-        padding-left: 0;
-      }
+      padding: 20px 0;
+      border-bottom: 1px solid $red;
 
       &:last-child {
-        padding-right: 0;
-        border-right: none;
+        border-bottom: none;
       }
 
       img {
@@ -36,6 +33,48 @@
       .content-wrapper {
         padding: 10px;
       }
+    }
+  }
+}
+
+// Tablet: дві колонки
+@include tablet {
+  #news .news-cards .news-card {
+    width: 50%;
+    padding: 20px;
+    border-bottom: none;
+
+    &:nth-child(odd) {
+      padding-left: 0;
+      border-right: 1px solid $red;
+    }
+
+    &:nth-child(even) {
+      padding-right: 0;
+    }
+  }
+}
+
+// Desktop: три колонки
+@include desktop {
+  #news .news-cards .news-card {
+    width: 33.333%;
+    padding: 0 20px;
+    border-right: 1px solid $red;
+
+    &:nth-child(odd),
+    &:nth-child(even) {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    &:first-child {
+      padding-left: 0;
+    }
+
+    &:last-child {
+      padding-right: 0;
+      border-right: none;
     }
   }
 }

@@ -3,3 +3,17 @@
   border-radius: 20px;
   border: 1px solid $grey;
 }
+
+// Медіа-запити (Mobile-first): стилі за замовчуванням — для мобільних,
+// далі вони доповнюються для планшетів і десктопів
+@mixin tablet {
+  @media (min-width: $tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $desktop) {
+    @content;
+  }
+}

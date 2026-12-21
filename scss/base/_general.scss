@@ -1,6 +1,13 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   background: var(--primary-color);
   color: var(--primary-text-color);
+  width: 100%;
   max-width: $widedesk;
   margin: 0 auto;
   padding: 0 $base-padding;
@@ -26,6 +33,8 @@ input::placeholder {
   border-radius: 5px;
   margin: 40px 0;
   border: 1px solid var(--red-color);
+  font-family: inherit;
+  cursor: pointer;
 
   p {
     margin: 0;
@@ -41,7 +50,8 @@ input::placeholder {
   }
 }
 
-img {
+img,
+video {
   max-width: 100%;
   height: auto;
 }

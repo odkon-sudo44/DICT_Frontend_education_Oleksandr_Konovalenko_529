@@ -2,8 +2,19 @@
   .logos {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     gap: 20px;
+
+    img {
+      width: 45%;
+      max-width: 160px;
+    }
+  }
+}
+
+@include desktop {
+  #partners .logos {
+    justify-content: space-between;
   }
 }

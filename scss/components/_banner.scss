@@ -1,14 +1,15 @@
+// Mobile: одна колонка, зображення під текстом
 #banner {
   position: relative;
-  height: 720px;
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  gap: 30px;
 
   .content-wrapper {
-    width: 67%;
+    width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 20px;
     position: relative;
     z-index: 9;
 
@@ -30,13 +31,12 @@
   }
 
   .image-wrapper {
-    position: absolute;
-    top: -80px;
-    right: 0;
-    width: 440px;
-    height: 800px;
+    position: relative;
+    width: 80%;
+    height: 420px;
+    margin: 0 auto;
     overflow: hidden;
-    border-radius: 0 0 220px 220px;
+    border-radius: 0 0 1000px 1000px;
     background: linear-gradient(180deg, var(--primary-color) 0%, var(--red-color) 100%);
 
     img {
@@ -45,6 +45,45 @@
       height: 100%;
       object-fit: cover;
       opacity: 0.85;
+    }
+  }
+}
+
+// Tablet: дві колонки — текст ліворуч, зображення праворуч
+@include tablet {
+  #banner {
+    height: 600px;
+    flex-direction: row;
+    align-items: center;
+
+    .content-wrapper {
+      width: 55%;
+      gap: 30px;
+    }
+
+    .image-wrapper {
+      position: absolute;
+      top: -80px;
+      right: 0;
+      width: 42%;
+      height: 680px;
+      margin: 0;
+    }
+  }
+}
+
+// Desktop
+@include desktop {
+  #banner {
+    height: 720px;
+
+    .content-wrapper {
+      width: 67%;
+    }
+
+    .image-wrapper {
+      width: 35%;
+      height: 800px;
     }
   }
 }

@@ -1,6 +1,10 @@
 #program {
+  // на вузьких екранах таблицю можна прокрутити по горизонталі
+  overflow-x: auto;
+
   table {
     width: 100%;
+    min-width: 600px;
     border-collapse: collapse;
 
     caption {
