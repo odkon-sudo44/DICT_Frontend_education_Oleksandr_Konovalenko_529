@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uk" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+          name="viewport">
+    <meta content="ie=edge" http-equiv="X-UA-Compatible">
+    <title>Grid Layout | Department of Information and
+        Communication Technologies</title>
+    <link href="css/main.css" rel="stylesheet">
+</head>
+<body class="grid-page">
+<div class="page-grid">
+    <header class="page-header">
+        <a class="logo" href="index.html">
+            <img src="images/logo.svg" alt="Логотип кафедри ІКТ" width="104" height="30">
+        </a>
+        <h1>Grid Layout</h1>
+    </header>
+
+    <nav class="page-nav">
+        <ul class="nav-list">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="index.html#specialties">Спеціальності</a></li>
+            <li><a href="index.html#science">Наука</a></li>
+            <li><a href="index.html#news">Новини</a></li>
+            <li><a class="is-active" href="grid.html">Grid Layout</a></li>
+        </ul>
+    </nav>
+
+    <main class="page-main">
+        <section class="intro">
+            <h2>Основна частина сторінки</h2>
+            <p>Це приклад контенту, розміщеного за допомогою CSS Grid.</p>
+        </section>
+
+        <div class="content-grid">
+            <article class="content">
+                <h3>Основна частина сторінки</h3>
+                <p>
+                    Це приклад контенту, розміщеного за допомогою CSS Grid. Сітка дозволяє
+                    керувати розташуванням елементів одночасно по рядках і стовпцях, тому
+                    її зручно використовувати для макету всієї сторінки.
+                </p>
+
+                <section class="gallery">
+                    <h3>Галерея зображень</h3>
+                    <div class="gallery-grid">
+                        <figure class="gallery-item gallery-item--large">
+                            <img src="https://picsum.photos/id/0/800/800" alt="Ноутбук на робочому столі"
+                                 width="800" height="800">
+                            <figcaption>Робоче місце</figcaption>
+                        </figure>
+                        <figure class="gallery-item">
+                            <img src="https://picsum.photos/id/2/400/400" alt="Ноутбук і кава" width="400"
+                                 height="400">
+                            <figcaption>Лабораторія</figcaption>
+                        </figure>
+                        <figure class="gallery-item">
+                            <img src="https://picsum.photos/id/3/400/400" alt="Студент за комп'ютером"
+                                 width="400" height="400">
+                            <figcaption>Навчання</figcaption>
+                        </figure>
+                        <figure class="gallery-item">
+                            <img src="https://picsum.photos/id/6/400/400" alt="Ноутбук на дерев'яному столі"
+                                 width="400" height="400">
+                            <figcaption>Проєкти</figcaption>
+                        </figure>
+                        <figure class="gallery-item">
+                            <img src="https://picsum.photos/id/9/400/400" alt="Клавіатура ноутбука" width="400"
+                                 height="400">
+                            <figcaption>Програмування</figcaption>
+                        </figure>
+                        <figure class="gallery-item gallery-item--wide">
+                            <img src="https://picsum.photos/id/48/800/400" alt="Комп'ютерний клас" width="800"
+                                 height="400">
+                            <figcaption>Комп'ютерний клас</figcaption>
+                        </figure>
+                        <figure class="gallery-item">
+                            <img src="https://picsum.photos/id/60/400/400" alt="Робочий стіл з технікою"
+                                 width="400" height="400">
+                            <figcaption>Обладнання</figcaption>
+                        </figure>
+                        <figure class="gallery-item">
+                            <img src="https://picsum.photos/id/119/400/400" alt="Ноутбук у кафе" width="400"
+                                 height="400">
+                            <figcaption>Хакатон</figcaption>
+                        </figure>
+                    </div>
+                </section>
+            </article>
+
+            <aside class="sidebar">
+                <h3>Sidebar</h3>
+                <ul class="sidebar-list">
+                    <li><a href="index.html#specialties">172 - Електронні комунікації та радіотехніка</a></li>
+                    <li><a href="index.html#specialties">126 - Інформаційні системи та технології</a></li>
+                    <li><a href="index.html#admission">Вступ 2025</a></li>
+                    <li><a href="index.html#contact">Контакти</a></li>
+                </ul>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <p>© Кафедра інформаційно-комунікаційних технологій ХАІ</p>
+        <a href="mailto:k504@khai.edu">k504@khai.edu</a>
+    </footer>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
