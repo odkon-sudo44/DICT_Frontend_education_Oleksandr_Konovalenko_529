@@ -1,0 +1,43 @@
+// Mobile: одна колонка
+#in-numbers {
+  .cards-wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    .card {
+      width: 100%;
+      padding: 10px;
+      border-bottom: 1px solid $red;
+      text-align: center;
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+// Tablet: дві колонки
+@include tablet {
+  #in-numbers .cards-wrapper .card {
+    width: 50%;
+
+    &:nth-last-child(2) {
+      border-bottom: none;
+    }
+  }
+}
+
+// Desktop: чотири колонки
+@include desktop {
+  #in-numbers .cards-wrapper .card {
+    width: 25%;
+    border-bottom: none;
+    border-right: 1px solid $red;
+
+    &:last-child {
+      border-right: none;
+    }
+  }
+}

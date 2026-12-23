@@ -1,0 +1,23 @@
+#program {
+  // на вузьких екранах таблицю можна прокрутити по горизонталі
+  overflow-x: auto;
+
+  table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+
+    caption {
+      margin-bottom: 12px;
+      font-weight: 700;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid var(--grey-color);
+    }
+  }
+}

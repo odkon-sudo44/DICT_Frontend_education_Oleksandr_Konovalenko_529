@@ -1,0 +1,22 @@
+#specialties {
+  .cards-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .card {
+      @include card;
+      width: 100%;
+    }
+  }
+}
+
+@include tablet {
+  #specialties .cards-wrapper {
+    flex-direction: row;
+
+    .card {
+      width: 50%;
+    }
+  }
+}

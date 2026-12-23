@@ -1,0 +1,31 @@
+footer {
+  padding: 40px 0;
+  border-top: 1px solid var(--grey-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+
+  .logo img {
+    display: block;
+  }
+
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@include tablet {
+  footer {
+    flex-direction: row;
+    justify-content: space-between;
+
+    .links {
+      flex-direction: row;
+      gap: 20px;
+    }
+  }
+}

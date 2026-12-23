@@ -1,0 +1,236 @@
+// Mobile / Tablet: бургер-меню
+header {
+  position: relative;
+  z-index: 10;
+  padding: $base-padding 0;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  align-items: center;
+
+  .logo {
+    width: 80px;
+    flex-shrink: 0;
+
+    img {
+      display: block;
+    }
+  }
+
+  nav {
+    flex: 1 1 auto;
+    display: flex;
+
+    .burger-menu {
+      margin-left: auto;
+      width: fit-content;
+
+      .menu-toggle {
+        margin: 0;
+        padding: 7px 10px;
+        color: $white;
+
+        &:focus {
+          background: var(--red-color);
+        }
+      }
+    }
+
+    .main-menu {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: none;
+      flex-direction: column;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+
+      .menu-link {
+        text-decoration: none;
+        color: $white;
+        text-transform: uppercase;
+        font-weight: bold;
+
+        &:hover {
+          color: var(--red-color);
+        }
+      }
+
+      &.show {
+        display: flex;
+        position: absolute;
+        top: 100%;
+        width: 100%;
+        left: 0;
+        margin: 0;
+        padding: 20px;
+        background: var(--primary-color);
+        border-bottom: 1px solid var(--grey-color);
+      }
+    }
+  }
+
+  .search {
+    width: 24px;
+    flex-shrink: 0;
+
+    img {
+      display: block;
+    }
+  }
+
+  .lang {
+    width: 104px;
+    flex-shrink: 0;
+
+    .lang-wrapper {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+
+      &::before {
+        content: "";
+        display: block;
+        width: 38px;
+        height: 24px;
+        border-radius: 100px;
+        border: 1px solid $white;
+        order: 2;
+      }
+
+      li {
+        font-size: 14px;
+        font-weight: bold;
+        line-height: 24px;
+        color: $grey;
+        position: relative;
+
+        a {
+          text-decoration: none;
+          color: $grey;
+          display: inline-block;
+          font-size: 14px;
+          font-weight: bold;
+          line-height: 24px;
+
+          &.is-active {
+            color: $white;
+          }
+        }
+
+        &.ua {
+          order: 1;
+
+          a {
+            &::after {
+              content: '';
+              display: none;
+              width: 18px;
+              height: 18px;
+              border-radius: 50%;
+              background: url("../images/uk.png");
+              background-size: 18px 18px;
+              position: absolute;
+              top: 3px;
+              right: -31px;
+            }
+
+            &.is-active {
+              &::after {
+                display: block;
+              }
+            }
+          }
+        }
+
+        &.en {
+          order: 3;
+
+          a {
+            &::before {
+              content: '';
+              display: none;
+              width: 18px;
+              height: 18px;
+              border-radius: 50%;
+              background: url("../images/en.png") no-repeat;
+              background-size: 18px 18px;
+              position: absolute;
+              top: 3px;
+              left: -31px;
+            }
+
+            &.is-active {
+              &::before {
+                display: block;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Tablet: більший логотип і відступи, меню відкривається в рядок
+@include tablet {
+  header {
+    gap: 20px;
+
+    .logo {
+      width: 104px;
+    }
+
+    nav {
+      .burger-menu .menu-toggle {
+        padding: 7px 14px;
+      }
+
+      .main-menu.show {
+        flex-direction: row;
+      }
+    }
+  }
+}
+
+// Desktop: меню у верхньому колонтитулі, бургер-кнопка прихована
+@include desktop {
+  header {
+    flex-wrap: wrap;
+
+    nav {
+      flex: 0 0 auto;
+      width: calc(100% - 292px);
+      justify-content: center;
+
+      .burger-menu {
+        display: none;
+      }
+
+      .main-menu {
+        display: flex;
+        flex-direction: row;
+
+        &.show {
+          position: static;
+          width: auto;
+          padding: 0;
+          background: none;
+          border: none;
+        }
+      }
+    }
+
+    .search {
+      margin-left: auto;
+    }
+  }
+}
